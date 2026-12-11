@@ -6,7 +6,7 @@
 
 An enterprise-grade contract auditing and risk intelligence web application built with **Python** and **Streamlit**. Designed to eliminate legal hallucinations, the engine extracts **100% verbatim, grounded risk clauses** from corporate agreements and PDF contracts in real time.
 
-🔗 **Live Deployment:** [https://streamlit.app](https://streamlit.app)
+🔗 **Live Deployment:** [https://streamlit.app](https://ai-compliance-auditor-live.streamlit.app)
 
 ---
 
