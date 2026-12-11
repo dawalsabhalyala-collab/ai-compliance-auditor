@@ -1,4 +1,3 @@
-# ai-compliance-auditor
 # 🛡️ Enterprise AI Compliance Auditor
 
 [![Live App](https://shields.io)](https://streamlit.app)
@@ -8,7 +7,6 @@
 An enterprise-grade contract auditing and risk intelligence web application built with **Python** and **Streamlit**. Designed to eliminate legal hallucinations, the engine extracts **100% verbatim, grounded risk clauses** from corporate agreements and PDF contracts in real time.
 
 🔗 **Live Deployment:** [https://streamlit.app](https://streamlit.app)
-
 
 ---
 
@@ -50,15 +48,3 @@ An enterprise-grade contract auditing and risk intelligence web application buil
    ```bash
    streamlit run auditor.py
    ```
-
----
-
-## 📂 Project Structure
-
-```text
-ai-compliance-auditor/
-├── auditor.py          # Main Streamlit application, auth & risk extraction engine
-├── style.css           # Lightweight dark-mode enterprise UI styling
-├── requirements.txt    # Python dependencies (streamlit, pdfplumber)
-└── README.md           # Project documentation
-```
